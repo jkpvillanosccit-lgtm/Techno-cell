@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechnoCell Store</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>📱 TechnoCell Store</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#products">Products</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Discover Your Next Smartphone!</h2>
+      <p>Grab amazing deals on top brands like Apple, Samsung, Vivo, Oppo, and more!</p>
+      <button onclick="scrollToProducts()">Shop Now</button>
+    </div>
+  </section>
+
+ <section id="products">
+  <h2>Our Products</h2>
+  <div class="product-grid">
+
+    <div class="product">
+      <img src="images/iphone.jpg" alt="iPhone 15 Pro">
+      <h3>iPhone 15 Pro</h3>
+      <p>₱78,990</p>
+      <button onclick="buy('iPhone 15 Pro')">Buy Now</button>
+    </div>
+
+    <div class="product">
+      <img src="images/samsung.jpg" alt="Samsung Galaxy S24">
+      <h3>Samsung Galaxy S24</h3>
+      <p>₱69,990</p>
+      <button onclick="buy('Samsung Galaxy S24')">Buy Now</button>
+    </div>
+
+    <div class="product">
+      <img src="images/vivo.jpg" alt="Vivo V30">
+      <h3>Vivo V30</h3>
+      <p>₱19,999</p>
+      <button onclick="buy('Vivo V30')">Buy Now</button>
+    </div>
+
+    <div class="product">
+      <img src="images/oppo.jpg" alt="Oppo Reno 11">
+      <h3>Oppo Reno 11</h3>
+      <p>₱22,499</p>
+      <button onclick="buy('Oppo Reno 11')">Buy Now</button>
+    </div>
+
+  </div>
+</section>
+
+
+  <footer>
+    <p>© 2025 TechnoCell Store. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
